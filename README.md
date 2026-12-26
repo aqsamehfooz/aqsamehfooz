@@ -45,12 +45,7 @@ An online grocery shopping application designed to make grocery shopping easier 
 **Frontend Development**
 - HTML5
 - CSS3
-- Tailwind CSS
 - Responsive Web Design
-
-**Backend & Database**
-- Laravel
-- MySQL
 
 **Development Tools**
 - Git
