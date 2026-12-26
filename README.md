@@ -1,12 +1,12 @@
 # Hi, I'm Aqsa Mehfooz
 
-Welcome to my GitHub profile!
+**Welcome to my GitHub profile!**
 
 I am a final-year Information Technology student from Pakistan with a strong interest in software development and modern web technologies. I enjoy developing practical applications, exploring innovative solutions, and expanding my knowledge through hands-on projects.
 
 My goal is to build efficient, user-friendly, and reliable software solutions while continuously improving my technical and problem-solving abilities.
 
-About Me
+**About Me**
 
 Currently pursuing a Bachelor's degree in Information Technology.
 
@@ -26,13 +26,13 @@ An online grocery shopping application designed to make grocery shopping easier 
 
 **Tech:** Python, HTML5, CSS3, JavaScript
 
-Featured Project
+**Featured Project**
 
 Smart Cart – Online Grocery System with Virtual Assistant
 
 Smart Cart is an online grocery shopping application designed to provide a convenient and user-friendly shopping experience. It allows users to explore grocery products, manage their shopping carts, and interact with an integrated virtual assistant for assistance.
 
-Project Highlights
+**Project Highlights**
 
 Online grocery shopping experience
 
